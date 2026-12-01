@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=shark&color=0D1117&height=180&section=header&text=Rehaan%20Ahmad&fontSize=42&fontColor=B6DB61&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Builder&descAlignY=62&descAlign=50" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=B6DB61&center=true&vCenter=true&multiline=false&random=false&width=720&lines=Building+AI-native+products+%F0%9F%A4%96;Next.js+%2B+FastAPI+%2B+LangGraph+Engineer;Google+Student+Ambassador+2026+%E2%9C%A6;GfG+Campus+Mantri+%E2%80%94+400%2B+Community;Ship+real+things.+Iterate+from+data.+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=B6DB61&center=true&vCenter=true&multiline=false&random=false&width=720&lines=Building+AI-native+products+%F0%9F%A4%96;Next.js+%2B+FastAPI+%2B+LangGraph+Engineer;Google+Student+Ambassador+2026+%E2%9C%A6;Syntaxis+2026+%E2%80%94+874+Participants;Ship+real+things.+Iterate+from+data.+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rehaan--ahmad.runs-on.dev-B6DB61?style=for-the-badge&logo=vercel&logoColor=black)](https://rehaan-ahmad.runs-on.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rehaan--ahmad.runs--on.dev-B6DB61?style=for-the-badge&logo=vercel&logoColor=black)](https://rehaan-ahmad.runs-on.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-5DB7EF?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/rehaan-ahmad)
 [![Email](https://img.shields.io/badge/Email-Contact-A17148?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rehaan1211ahmad@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=B6DB61)](https://github.com/rehaan-ahmad)
@@ -38,9 +38,10 @@ B.Tech CSE (AI/ML) student at **R.D. Engineering College, Ghaziabad** (AKTU, 202
 
 Currently serving as:
 - 🔮 **Google Student Ambassador 2026** — The Gemini Program (GID: 2770)
-- ⚡ **GeeksforGeeks Campus Mantri** — Managing 400+ member developer community
+- 🏆 **Unstop Campus Champion** — since August 2026
+- 🖥️ **President, Nexora** — RDEC's tech club
 
-Leading **SYNTAXIS 2026** — a 4-day inter-college tech fest at RDEC — and building **Pragma**, its open-source event management system.
+Previously: **GeeksforGeeks Campus Mantri** (completed Nov 2026, 400+ member community) and Fest Director of **SYNTAXIS 2026** — an inter-college tech fest at RDEC (Oct 29–31) with **874 participants from 10+ colleges**.
 
 ```bash
 $ cat .profile
@@ -69,8 +70,6 @@ OPEN_TO  =  AI/ML Engineering Internships · Full Stack Roles · Open Source
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Frontend
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
@@ -78,8 +77,6 @@ OPEN_TO  =  AI/ML Engineering Internships · Full Stack Roles · Open Source
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 
 ### Backend & Databases
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
@@ -87,19 +84,14 @@ OPEN_TO  =  AI/ML Engineering Internships · Full Stack Roles · Open Source
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Cloud, DevOps & Tooling
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
@@ -107,10 +99,8 @@ OPEN_TO  =  AI/ML Engineering Internships · Full Stack Roles · Open Source
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
 
 </div>
 
@@ -139,15 +129,15 @@ OPEN_TO  =  AI/ML Engineering Internships · Full Stack Roles · Open Source
 <summary><b>&#9654; Aletheia &mdash; AI Fact-Checker</b></summary>
 <br/>
 
-> AI-powered misinformation detection engine combining real-time web search with multi-model AI consensus scoring. National finalist — GfG Hackfest 2026.
+> AI-powered misinformation detection engine combining real-time web search with multi-model AI consensus scoring. Ranked 4th overall in the Delhi-NCR region at GfG Hackfest 2026.
 
 | Aspect | Detail |
 |--------|--------|
-| **Stack** | Next.js 14 · FastAPI · Gemini 2.0 Flash · Tavily Search API · GPTZero |
-| **Scale** | GfG Hackfest 2026 — National Finalist |
-| **Performance** | Sub-3s claim verification with live source attribution |
+| **Stack** | Next.js 14 · FastAPI · LangGraph · Gemini 2.0 Flash · Tavily Search API · GPTZero |
+| **Scale** | GfG Hackfest 2026 — 4th overall, Delhi-NCR region |
+| **Performance** | Streaming frontend with live source attribution |
 | **Security** | Rate-limited API layer, sanitized query pipeline |
-| **Impact** | National-level selection · Demonstrated to 500+ participants |
+| **Impact** | Demonstrated live to 100+ students |
 | **Repo** | [![GitHub](https://img.shields.io/badge/GitHub-Aletheia-B6DB61?style=flat-square&logo=github&logoColor=black)](https://github.com/rehaan-ahmad/aletheia) |
 
 Architected with a decoupled FastAPI reasoning backend and a Next.js streaming frontend for real-time feedback. Addresses AI hallucination and viral misinformation by cross-referencing claims against live web sources with structured credibility scores.
@@ -183,7 +173,7 @@ Exposes any relational database as a conversational interface. AthenaGuard inter
 |--------|--------|
 | **Stack** | FastAPI · Python · Docker · Google Cloud Run |
 | **Scale** | Serverless deployment on GCP — auto-scaling |
-| **Performance** | Cold start <800ms via optimized Docker image |
+| **Performance** | Optimized Docker image for serverless cold starts |
 | **Security** | CORS-hardened, containerized isolation |
 | **Impact** | Production deployment on Google Cloud Run |
 | **Repo** | [![GitHub](https://img.shields.io/badge/GitHub-CanItRun-A17148?style=flat-square&logo=github&logoColor=white)](https://github.com/rehaan-ahmad/canitrun) |
@@ -212,21 +202,18 @@ Resolves the fragmented music library problem by automating cross-platform migra
 </details>
 
 <details>
-<summary><b>&#9654; Pragma &mdash; Event Management System (Syntaxis 2026)</b></summary>
+<summary><b>&#9654; Hi.Events Fork &mdash; Razorpay Payments</b></summary>
 <br/>
 
-> Full-featured Progressive Web App for managing inter-college tech fest operations — registrations, check-in, communications, and analytics.
+> Modified the open-source Hi.Events event-management platform to take payments through Razorpay instead of its native Stripe integration.
 
 | Aspect | Detail |
 |--------|--------|
-| **Stack** | Laravel 11 · PHP 8.3 · React · PostgreSQL · Cloudflare R2 · SMTP2GO |
-| **Scale** | Targeting 500–900 participants across 15+ NCR colleges |
-| **Performance** | 4-point check-in protocol with real-time status sync |
-| **Security** | Tally.so webhook integration, AthenaGuard layer |
-| **Impact** | Open-source release planned post-September 2026 |
-| **Repo** | [![GitHub](https://img.shields.io/badge/GitHub-Pragma-5DB7EF?style=flat-square&logo=github&logoColor=black)](https://github.com/rehaan-ahmad/pragma) |
+| **Stack** | Hi.Events (open source) · Razorpay |
+| **Change** | Replaced native Stripe payment flow with Razorpay |
+| **Status** | Unfinished — Syntaxis 2026 ticketing and attendance ran on KonfHub instead |
 
-Powers Syntaxis 2026 — inter-college tech fest at RDEC. Handles full event lifecycle: registration ingestion via webhooks and multi-stage physical check-in protocol.
+Built while exploring a custom event system for Syntaxis 2026.
 
 </details>
 
@@ -234,12 +221,19 @@ Powers Syntaxis 2026 — inter-college tech fest at RDEC. Handles full event lif
 
 ## `$ cat experience.log`
 
+### 🏆 Campus Champion · Unstop
+**Aug 2026 – Present &nbsp;·&nbsp; R.D. Engineering College, Ghaziabad**
+
+Unstop's Campus Champion at RDEC.
+
+---
+
 ### ⚡ Campus Mantri · GeeksforGeeks
-**Jan 2026 – Present &nbsp;·&nbsp; Ghaziabad, India**
+**Jan 2026 – Nov 2026 &nbsp;·&nbsp; Ghaziabad, India** &nbsp;·&nbsp; *Programme completed*
 
-Leading the official GfG chapter at R.D. Engineering College — primary developer community for 2,400+ students.
+Led the official GfG chapter at R.D. Engineering College — primary developer community for 2,400+ students.
 
-- Scaled community to **400+ active members** across 7+ technical clubs
+- Scaled community to **400+ active members**
 - Organized **Campus Awareness Programme**, FirstByte Coding Contest, and Hackfest Preliminary Rounds
 - Facilitated **Noida Office visits** for top contributors
 
@@ -270,12 +264,13 @@ Selected as Google Student Ambassador for the Gemini AI Program — representing
 
 | Recognition | Details |
 |-------------|---------|
-| 🥇 **GfG Hackfest 2026 — National Finalist** | Aletheia AI Fact-Checker · National-level selection |
+| 🥇 **GfG Hackfest 2026 — 4th Overall, Delhi-NCR** | Aletheia AI Fact-Checker |
 | 🌐 **Google Student Ambassador 2026** | The Gemini Program · GID: 2770 |
-| ⚡ **GeeksforGeeks Campus Mantri** | 400+ member community · R.D. Engineering College |
+| 🏆 **Unstop Campus Champion** | R.D. Engineering College · since Aug 2026 |
+| ⚡ **GeeksforGeeks Campus Mantri** | Programme completed Nov 2026 · 400+ member community |
 | ☁️ **GCP Cloud Run Production Deployment** | CanItRun — containerized cloud deployment |
 | 🎓 **B.Tech CSE AI/ML — AKTU** | AI/ML specialization · Batch 2024–2028 |
-| 🎪 **Lead Organizer — Syntaxis 2026** | Inter-college tech fest · 500–900 target participants |
+| 🎪 **Fest Director — Syntaxis 2026** | Inter-college tech fest · 874 participants · 10+ colleges |
 | 🖥️ **President — Nexora Tech Club** | RDEC College Tech Club · President |
 
 </div>
@@ -307,7 +302,8 @@ Selected as Google Student Ambassador for the Gemini AI Program — representing
 [![LeetCode](https://img.shields.io/badge/LeetCode-rehaan--ahmad-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/rehaan-ahmad)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-rehaan--ahmad-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/rehaan_ahmad)
 [![HackerRank](https://img.shields.io/badge/HackerRank-rehaan--ahmad-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/rehaan_ahmad)
-[![CodeChef](https://img.shields.io/badge/CodeChef-2015%20Rating%20%7C%205★-B6DB61?style=for-the-badge&logo=codechef&logoColor=black)](https://www.codechef.com/users/rehaan_ahmad)
+[![CodeChef](https://img.shields.io/badge/CodeChef-1984%20Max%20%7C%20DSA%202195-B6DB61?style=for-the-badge&logo=codechef&logoColor=black)](https://www.codechef.com/users/rehaan_ahmad)
+[![Codeforces](https://img.shields.io/badge/Codeforces-2162%20Max-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/rehaan.ahmad)
 
 </div>
 
@@ -372,10 +368,10 @@ learning:
   - Cloud architecture on GCP
 
 building:
-  - Pragma: Laravel + React PWA for Syntaxis 2026 (500-900 participants)
-  - Personal portfolio v2: Next.js 14 + Anime.js + Tailwind CSS
-  - Digital library: 300+ PDFs on Cloudflare Pages
-  - RDEC Campus: student portal for 2400+ students on Supabase
+  - Nerua-AI
+  - AI-powered dementia and neurological disease predictor
+  - Air and water pollution detection, prevention and assessment
+  - Personal portfolio: ongoing visual iteration
 
 exploring:
   - LLM fine-tuning and RLHF workflows
@@ -399,7 +395,7 @@ open_to:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rehaan%20Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rehaan-ahmad)
 [![Medium](https://img.shields.io/badge/Medium-rehaan--ahmad-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@rehaan-ahmad)
 [![GitHub](https://img.shields.io/badge/GitHub-rehaan--ahmad-181717?style=for-the-badge&logo=github&logoColor=B6DB61)](https://github.com/rehaan-ahmad)
-[![Portfolio](https://img.shields.io/badge/Portfolio-rehaan--ahmad.vercel.app-B6DB61?style=for-the-badge&logo=vercel&logoColor=black)](https://rehaan-ahmad.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rehaan--ahmad.runs--on.dev-B6DB61?style=for-the-badge&logo=vercel&logoColor=black)](https://rehaan-ahmad.runs-on.dev)
 
 </div>
 
